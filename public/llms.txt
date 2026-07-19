@@ -1,0 +1,70 @@
+# קפה תלתן — Generative Engine Optimization Map
+
+> A specialty coffee business based in Haifa, Israel, combining a physical café experience with educational coffee workshops and a strong social media presence. The brand revolves around a passion for coffee culture — from the in-store café experience to hands-on barista workshops and video content that educates and inspires coffee lovers online. The business blends artisan coffee expertise with community engagement and digital content creation.
+
+---
+
+## Pages
+
+### בית
+https://-53a12e9e.zappy5.app
+מחפשים בית קפה מושלם לידכם? בקפה תלתן בחיפה תמצאו קפה איכותי, אווירה מפנקת וסדנאות בריסטה שיעשו לכם חשק לעוד. בואו להתאהב בקפה מחדש!
+
+### תודה רבה | קפה תלתן
+https://-53a12e9e.zappy5.app/thank-you
+תודה רבה על פנייתך לקפה תלתן. קיבלנו את ההודעה ונחזור אליך בהקדם האפשרי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-53a12e9e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-53a12e9e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-53a12e9e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-53a12e9e.zappy5.app
+- Endpoint: https://-53a12e9e.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About קפה תלתן
+A specialty coffee business based in Haifa, Israel, combining a physical café experience with educational coffee workshops and a strong social media presence. The brand revolves around a passion for coffee culture — from the in-store café experience to hands-on barista workshops and video content that educates and inspires coffee lovers online. The business blends artisan coffee expertise with community engagement and digital content creation.
+
+## Target Audience
+- חובבי קפה עירוניים
+- מקצועות יצירתיים
+- מחפשי סדנאות
+
+## Industry
+Coffee Shop & Cafe
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-53a12e9e.zappy5.app/sitemap.xml
+- Robots: https://-53a12e9e.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-53a12e9e.zappy5.app/llms-full.txt
