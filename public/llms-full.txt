@@ -2,13 +2,13 @@
 
 A specialty coffee business based in Haifa, Israel, combining a physical café experience with educational coffee workshops and a strong social media presence. The brand revolves around a passion for coffee culture — from the in-store café experience to hands-on barista workshops and video content that educates and inspires coffee lovers online. The business blends artisan coffee expertise with community engagement and digital content creation.
 
-Source: https://-53a12e9e.zappy5.app
+Source: https://example.com
 
 ---
 
 ## בואו לטעום את הקפה הכי טוב בעיר — קפה תלתן
 
-URL: https://-53a12e9e.zappy5.app
+URL: https://example.com
 Description: מחפשים בית קפה מושלם לידכם? בקפה תלתן בחיפה תמצאו קפה איכותי, אווירה מפנקת וסדנאות בריסטה שיעשו לכם חשק לעוד. בואו להתאהב בקפה מחדש!
 
 בואו לטעום את הקפה הכי טוב בעיר — קפה תלתן
@@ -582,7 +582,7 @@ Description: מחפשים בית קפה מושלם לידכם? בקפה תלתן
 
 ## מדיניות פרטיות
 
-URL: https://-53a12e9e.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -848,7 +848,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-53a12e9e.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1123,7 +1123,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-53a12e9e.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1417,7 +1417,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה | קפה תלתן
 
-URL: https://-53a12e9e.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה רבה על פנייתך לקפה תלתן. קיבלנו את ההודעה ונחזור אליך בהקדם האפשרי.
 
 תודה רבה | קפה תלתן
